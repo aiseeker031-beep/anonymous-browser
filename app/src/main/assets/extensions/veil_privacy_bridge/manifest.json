@@ -1,0 +1,23 @@
+{
+  "manifest_version": 2,
+  "name": "Veil Privacy Bridge",
+  "version": "1.0.0",
+  "description": "Built-in GeckoView proxy router, ad/tracker blocker, URL sanitizer, and header spoofer.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "veil-privacy@veil.browser"
+    }
+  },
+  "permissions": [
+    "nativeMessaging",
+    "geckoViewAddons",
+    "proxy",
+    "webRequest",
+    "webRequestBlocking",
+    "privacy",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  }
+}

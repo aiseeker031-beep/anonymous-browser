@@ -1,0 +1,6 @@
+{
+  "name": "Veil",
+  "description": "Anonymous GeckoView browser with built-in Tor onion routing, live proxy switcher, and 28 privacy protections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Veil</string>
+    <string name="tagline_stealth">Zero-Trace GeckoView Browser</string>
+    <string name="cd_vpn_shield">Open VPN and proxy switcher</string>
+    <string name="cd_burn_identity">Burn session and switch to new identity</string>
+    <string name="cd_privacy_drawer">Open 28 privacy controls</string>
+    <string name="cd_tabs_switcher">Open container tabs switcher</string>
+    <string name="cd_nav_back">Navigate back</string>
+    <string name="cd_nav_forward">Navigate forward</string>
+    <string name="cd_nav_reload">Reload current page</string>
+    <string name="cd_nav_stop">Stop loading page</string>
+    <string name="cd_nav_home">Return to stealth start page</string>
+    <string name="cd_refresh_proxies">Refresh free proxy nodes</string>
+    <string name="cd_close_tab">Close tab</string>
+    <string name="cd_veil_emblem">Veil anonymous browser shield emblem</string>
+    <string name="hint_address_bar">Search privately or enter URL / .onion</string>
+    <string name="label_proxy_switcher">Live VPN &amp; Proxy Switcher</string>
+    <string name="label_privacy_vault">28 Privacy &amp; Anonymity Controls</string>
+    <string name="label_burn_done">Identity burned — RAM wiped &amp; route rotated</string>
+</resources>
